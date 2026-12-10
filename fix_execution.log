@@ -1,0 +1,20 @@
+[2026-01-05 09:56:55] Starting fix_departments_range.php
+[2026-01-05 09:56:55] Backing up user-department associations...
+[2026-01-05 09:56:55] Found 13 associations.
+[2026-01-05 09:56:55] Clearing existing departments...
+[2026-01-05 09:56:55] Seeding departments 1-20...
+[2026-01-05 09:56:55] Restoring user associations...
+[2026-01-05 09:56:55] Restored User ID 1 to Dept: الإدارة 1 (New ID: 1)
+[2026-01-05 09:56:55] Restored User ID 13 to Dept: الإدارة 1 (New ID: 1)
+[2026-01-05 09:56:55] Restored User ID 14 to Dept: الإدارة 2 (New ID: 2)
+[2026-01-05 09:56:55] Restored User ID 15 to Dept: الإدارة 3 (New ID: 3)
+[2026-01-05 09:56:55] Restored User ID 35 to Dept: الإدارة 3 (New ID: 3)
+[2026-01-05 09:56:55] Restored User ID 16 to Dept: الإدارة 4 (New ID: 4)
+[2026-01-05 09:56:55] Restored User ID 17 to Dept: الإدارة 5 (New ID: 5)
+[2026-01-05 09:56:55] Restored User ID 18 to Dept: الإدارة 6 (New ID: 6)
+[2026-01-05 09:56:55] Restored User ID 33 to Dept: الإدارة 6 (New ID: 6)
+[2026-01-05 09:56:56] Restored User ID 19 to Dept: الإدارة 7 (New ID: 7)
+[2026-01-05 09:56:56] Restored User ID 20 to Dept: الإدارة 8 (New ID: 8)
+[2026-01-05 09:56:56] Restored User ID 21 to Dept: الإدارة 9 (New ID: 9)
+[2026-01-05 09:56:56] Restored User ID 22 to Dept: الإدارة 10 (New ID: 10)
+[2026-01-05 09:56:56] CRITICAL ERROR: There is no active transaction
